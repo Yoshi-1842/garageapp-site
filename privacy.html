@@ -28,7 +28,7 @@
 <body>
 <main>
   <h1>Dashwise Privacy Policy</h1>
-  <p class="sub">Effective November 14, 2026</p>
+  <p class="sub">Effective December 10, 2026</p>
 
   <p>Dashwise helps you keep up with your cars' maintenance, read your car through an OBD-II adapter, and ask an AI
   mechanic. This page explains what the app keeps, what it sends, who helps run it, and how to delete it. In short:
@@ -36,7 +36,8 @@
 
   <h2>On your iPhone</h2>
   <p>Your cars and everything about them stay on your iPhone: nickname, VIN, license plate, photos, mileage,
-  services, reminders, trips, fill-ups, trouble codes and specs. Dashwise doesn't copy them to its server.
+  services, reminders, trips, fill-ups and charges (with their place, if you add one), trouble codes and specs. Dashwise doesn't copy them to its server, except the service history of a car you choose to
+  share with its next owner (below).
   Removing the app, or <em>Profile › Data › Remove all cars and data</em>, deletes them.</p>
   <p>Test versions of the app (TestFlight) also keep logs on your iPhone: what the adapter and the car said, and
   what the AI features sent and received. They leave your iPhone only if you attach them to a report.</p>
@@ -78,6 +79,26 @@
       <td>Counts per car model, not linked to you after they're added up.</td>
     </tr>
     <tr>
+      <td>Cost estimate for a fill-up or charge logged without a price</td>
+      <td>A state (the place's, if you added one, or your license plate's), the kind of fuel and the day. Never the
+        plate, the car or the address.</td>
+      <td>Nothing. The average price comes from the U.S. Energy Information Administration.</td>
+    </tr>
+    <tr>
+      <td>Share a car's service history with its next owner (off until you turn it on)</td>
+      <td>The car's VIN, and each service's name, date and mileage, again each time one changes. Never your name, costs,
+        notes, plate, photos or places.</td>
+      <td>The services, under a one-way fingerprint of the VIN, linked to your account, until you stop sharing, delete
+        the car with its shared history, or delete your account. Anyone signed in who has the VIN can see a summary: how
+        many services, their kinds, the first and last month and the highest mileage. Someone you give a code gets every
+        service, and keeps their copy. The server notes which account used it.</td>
+    </tr>
+    <tr>
+      <td>Look for a previous owner's service history (when you look up a VIN while signed in, or ask for it)</td>
+      <td>The VIN, and the seller's code if you have one.</td>
+      <td>How many lookups you made this month. Not the VIN you asked about.</td>
+    </tr>
+    <tr>
       <td>Submit a report and Send a report</td>
       <td>Your note, a screenshot or file if you add one, your cars' year, make, model and mileage, the app version
         and your plan. A car report also includes what the adapter read, with the VIN hidden.</td>
@@ -108,14 +129,18 @@
   <h2>What Dashwise doesn't do</h2>
   <ul>
     <li>No ads, no tracking across apps or websites, no selling or renting data.</li>
-    <li>No location. Trips are measured from the car's own speed and odometer.</li>
+    <li>No following where you go. Trips are measured from the car's own speed and odometer. Only if you allow it, a
+      fill-up or charge gets the place where it was logged: your iPhone asks for its position once, while the app is
+      open, and Apple turns it into an address and draws the map. The place stays on your iPhone and in your iCloud;
+      it's never sent to our server or to the AI mechanic, except the state alone when a cost is estimated. You can remove it from the entry, or turn location off in
+      your iPhone's Settings.</li>
     <li>Dashwise is for people 13 and older. On first launch the app asks your date of birth once, on your iPhone; it
       keeps only whether you're old enough, never the date, and sends nothing about it.</li>
   </ul>
 
   <h2>Deleting your data</h2>
   <p>In the app, <em>Profile › Account › Delete account</em> deletes your account and what the server keeps
-  about you: your email and sign-in, and the reports and files you sent. What remains is tied only to a random
+  about you: your email and sign-in, the reports and files you sent, and the service histories you shared. What remains is tied only to a random
   number that no longer leads to you: how much the AI features were used and what they cost, when you agreed to the
   Terms of Use and this policy, and facts found about
   car models (specs and maintenance intervals from makers' manuals and public pages), which help every owner of that
