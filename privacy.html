@@ -28,17 +28,17 @@
 <body>
 <main>
   <h1>Dashwise Privacy Policy</h1>
-  <p class="sub">Effective December 11, 2026</p>
+  <p class="sub">Effective December 23, 2026</p>
 
   <p>Dashwise helps you keep up with your cars' maintenance, read your car through an OBD-II adapter, and ask an AI
   mechanic. This page explains what the app keeps, what it sends, who helps run it, and how to delete it. In short:
-  your cars live on your iPhone, the app has no ads and no tracking, and nothing about you is sold.</p>
+  your cars live on your iPhone, a car goes to our server only if you share it, the app has no ads and no tracking, and nothing about you is sold.</p>
 
   <h2>On your iPhone</h2>
   <p>Your cars and everything about them stay on your iPhone: nickname, VIN, license plate, photos, mileage,
-  services, reminders, trips, fill-ups and charges (with their place, if you add one), trouble codes and specs. If your iPhone uses iCloud, they also sync through your own iCloud to your other devices;
-  only you can open them there. Dashwise doesn't copy them to its server, except the service history of a car you choose
-  to share with its next owner, and what the features below send.
+  services with their receipts and invoices, reminders, trips, fill-ups and charges (with their place, if you add one), trouble codes and specs. If your iPhone uses iCloud, they also sync through your own iCloud to your other devices;
+  only you can open them there. Dashwise doesn't copy them to its server, except a car you choose to share with family or
+  friends, the service history of a car you choose to share with its next owner, and what the features below send.
   <em>Profile › Your data › Remove all cars and data</em> deletes them from your iPhone and your iCloud. Deleting the app
   removes them from that iPhone; the copy in your iCloud stays until you delete it in your iPhone's Settings.</p>
   <p>Test versions of the app (TestFlight) also keep logs on your iPhone: what the adapter and the car said, and
@@ -49,7 +49,8 @@
   report), the app creates an account for you. Until you sign in it has no name or email, only a random ID.
   If you use Sign in with Apple, the account also keeps the email Apple gives us, which can be Apple's private
   relay address, and Apple's ID for you, so you can sign in to the same account on another iPhone. If Apple shares
-  your first name, it fills in your name in Profile on your iPhone; it isn't sent to our server.</p>
+  your first name, it fills in your name in Profile on your iPhone; it isn't sent to our server unless you share a car
+  or join one, when the people on that car see the name you choose.</p>
   <p>When you agree to the <a href="terms.html">Terms of Use</a> and this policy in the app, your account keeps which
   version of each you agreed to, the time on your iPhone when you checked the box, the time our server received it, and
   the app version. It's the record that you agreed.</p>
@@ -65,7 +66,7 @@
       <td>AI mechanic</td>
       <td>Your question, and the car's details that help answer it: year, make, model, engine, mileage, specs,
         maintenance history with your notes, trouble codes, recent driving and, while the adapter is connected, its readings.
-        Never the VIN, plate, nickname or photos.</td>
+        Never the VIN, plate, nickname, photos or receipts.</td>
       <td>Not your questions. The answer, and values the mechanic finds for your car, are kept with your account for
         about a day, so you can leave the app and come back to them; values you save may improve what other owners of the same model see, without anything about
         you.</td>
@@ -89,6 +90,26 @@
       <td>A state (the place's, if you added one, or your license plate's), the kind of fuel and the day. Never the
         plate, the car or the address.</td>
       <td>Nothing. The average price comes from the U.S. Energy Information Administration.</td>
+    </tr>
+    <tr>
+      <td>Share a car with family or friends (off until you turn it on for a car)</td>
+      <td>The car's VIN, nickname, make, model and engine; its mileage, oil life, fuel or battery level and when they
+        were read; reminders; services with their costs, notes, receipts and invoices; trouble codes; the car's photo,
+        without where or when it was taken; and the name you choose to show. Again each time one changes, also after a
+        drive while the app is closed. Never its trips, places, location or license plate.</td>
+      <td>All of it, readable, linked to your account, for the people you invite. Each of them sees it, keeps a copy on
+        their iPhone, and can add, change and remove services, reminders, receipts and the photo. It stays until you stop sharing or
+        delete your account, or 90 days after your plan ends. Then it's deleted from our server and leaves the others'
+        phones, except for someone who already had the same car in their own garage: they keep their car with what was
+        added while it was shared. If you add something to someone else's car, it stays with that car after you leave,
+        without your name.</td>
+    </tr>
+    <tr>
+      <td>Notifications about a shared car (only if you allow notifications)</td>
+      <td>The address Apple gives your iPhone for notifications (a push token).</td>
+      <td>The token, linked to your account, until you sign out, have no shared car left or delete your account. When a
+        drive makes something due, we send the car's nickname and what is due through Apple to the other people's
+        phones.</td>
     </tr>
     <tr>
       <td>Share a car's service history with its next owner (off until you turn it on)</td>
@@ -124,12 +145,12 @@
 
   <h2>Who helps run Dashwise</h2>
   <ul>
-    <li><strong>Supabase</strong> hosts the server and its database.</li>
+    <li><strong>Supabase</strong> hosts the server, its database and its files.</li>
     <li><strong>Anthropic</strong> (Claude) answers the AI mechanic and the car lookup. It receives what is listed
       above for those features, without your name, email or account. It doesn't use it to train its models, and deletes it
       within 30 days unless the law or its safety rules require longer.</li>
     <li><strong>Resend</strong> delivers report emails to the developer.</li>
-    <li><strong>Apple</strong> provides Sign in with Apple, iCloud, maps, TestFlight and the App Store.</li>
+    <li><strong>Apple</strong> provides Sign in with Apple, iCloud, notifications, maps, TestFlight and the App Store.</li>
   </ul>
   <p>Each handles the data only to provide its service. Dashwise has no advertising or analytics partners.</p>
 
@@ -148,7 +169,9 @@
 
   <h2>Deleting your data</h2>
   <p>In the app, <em>Profile › Delete account</em> deletes your account and what the server keeps
-  about you: your email and sign-in, the reports and files you sent, and the service histories you shared. What remains is tied only to a random
+  about you: your email and sign-in, the reports and files you sent, the service histories you shared, the cars you
+  shared with their receipts, and your iPhone's address for notifications. What you added to a car someone else shared
+  with you stays with that car, without your name. What else remains is tied only to a random
   number that no longer leads to you: how much the AI features were used and what they cost, which car models were looked up, your
   yes or no answers about dash readings, the plan or code the account had, when you agreed to the
   Terms of Use and this policy, and facts found about
